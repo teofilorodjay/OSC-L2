@@ -1,0 +1,79 @@
+Microsoft Windows [Version 10.0.26100.6584]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\teofi> cd downloads
+
+C:\Users\teofi\Downloads> md OS-L2
+
+C:\Users\teofi\Downloads> cd OS-L2
+
+C:\Users\teofi\Downloads\OS-L2> md Samsung Apple Sony
+
+C:\Users\teofi\Downloads\OS-L2>echo Samsung.pdf
+Samsung.pdf
+
+C:\Users\teofi\Downloads\OS-L2>echo Samsung Book > "Samsung.pdf"
+
+C:\Users\teofi\Downloads\OS-L2> echo Macbook Air > "Apple Macbook Air.txt"
+
+C:\Users\teofi\Downloads\OS-L2> echo Sony alpha > "Sony alpha.docx"
+
+C:\Users\teofi\Downloads\OS-L2>notepad User_1.txt
+
+C:\Users\teofi\Downloads\OS-L2> copy User_1.txt User_2.txt
+        1 file(s) copied.
+
+C:\Users\teofi\Downloads\OS-L2> note pad User_2.txt
+'note' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\teofi\Downloads\OS-L2>notepad User_2.txt
+
+C:\Users\teofi\Downloads\OS-L2>copy User_1.txt User_3.txt
+        1 file(s) copied.
+
+C:\Users\teofi\Downloads\OS-L2>notepad User_3.txt
+
+C:\Users\teofi\Downloads\OS-L2> copy User_1.txt User_4.txt
+        1 file(s) copied.
+
+C:\Users\teofi\Downloads\OS-L2>notepad User_4.txt
+
+C:\Users\teofi\Downloads\OS-L2> move User_1.txt Samsung
+        1 file(s) moved.
+
+C:\Users\teofi\Downloads\OS-L2>move User_2.txt Apple
+        1 file(s) moved.
+
+C:\Users\teofi\Downloads\OS-L2>move User_3.txt Sony
+        1 file(s) moved.
+
+C:\Users\teofi\Downloads\OS-L2>move User_4.txt Samsung
+        1 file(s) moved.
+
+C:\Users\teofi\Downloads\OS-L2>md Users "Brand Specs"
+
+C:\Users\teofi\Downloads\OS-L2>move "Samsung Book.pdf" "Brand Specs"
+The system cannot find the file specified.
+
+C:\Users\teofi\Downloads\OS-L2>move Samsung.pdf "Brand Specs"
+        1 file(s) moved.
+
+C:\Users\teofi\Downloads\OS-L2>move "Apple Macbook Air.txt" "Brand Specs"
+        1 file(s) moved.
+
+C:\Users\teofi\Downloads\OS-L2>move "Sony Alpha.docx" "Brand Specs"
+        1 file(s) moved.
+
+C:\Users\teofi\Downloads\OS-L2>dir /b /s S*.* > lists_s.txt
+
+C:\Users\teofi\Downloads\OS-L2> dir /b /s *.txt > list_txt.txt
+
+C:\Users\teofi\Downloads\OS-L2>if If Samsung.pdf exists
+if exist Samsung.pdf (
+    echo Deleting Now Bhie
+    del Samsung.pdf
+) else (
+    mkdir Fold7
+    echo Samsung Galaxy Fold 7 > Fold7\Samsung.pdf
+)
